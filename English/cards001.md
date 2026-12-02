@@ -133,3 +133,8 @@ A collection of flashcards for learning.
 
 жд переезд
 
+
+## dipped beam
+
+ближний свет
+
