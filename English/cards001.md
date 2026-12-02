@@ -138,3 +138,8 @@ A collection of flashcards for learning.
 
 ближний свет
 
+
+## full beam
+
+дальний свет
+
