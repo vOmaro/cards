@@ -148,3 +148,8 @@ A collection of flashcards for learning.
 
 запасное колесо
 
+
+## beam
+
+луч, пучок света
+
