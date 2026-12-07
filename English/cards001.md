@@ -143,3 +143,8 @@ A collection of flashcards for learning.
 
 дальний свет
 
+
+## spare wheel
+
+запасное колесо
+
