@@ -158,3 +158,8 @@ A collection of flashcards for learning.
 
 обгонять
 
+
+## roundabout
+
+круговое движение
+
