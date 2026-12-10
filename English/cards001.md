@@ -153,3 +153,8 @@ A collection of flashcards for learning.
 
 луч, пучок света
 
+
+## to overtake
+
+обгонять
+
