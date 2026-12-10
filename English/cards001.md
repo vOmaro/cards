@@ -187,3 +187,8 @@ A collection of flashcards for learning.
 
 застроенный
 
+
+## stoppage
+
+остановка
+
