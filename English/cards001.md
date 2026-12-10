@@ -213,3 +213,10 @@ A collection of flashcards for learning.
 
 мешать
 
+
+## foresee
+
+предвидеть
+
+прогнозировать
+
