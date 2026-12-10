@@ -227,3 +227,8 @@ A collection of flashcards for learning.
 
 оканчиваться
 
+
+## carriageway
+
+проезжая часть
+
