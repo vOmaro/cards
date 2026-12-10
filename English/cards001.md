@@ -192,3 +192,10 @@ A collection of flashcards for learning.
 
 остановка
 
+
+## undergo
+
+проходить
+
+претерпеть
+
