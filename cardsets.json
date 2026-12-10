@@ -35,10 +35,10 @@
     "name": "English",
     "description": null,
     "created": "2026-11-24T17:49:09.425",
-    "lastModified": "2026-12-10T14:49:46.739",
+    "lastModified": "2026-12-10T14:50:42.601",
     "lastStudied": null,
     "version": "0.0.1",
-    "totalCards": 36,
+    "totalCards": 37,
     "settings": {
       "newCardsPerWeek": 21,
       "futureCardsPerCycle": 7,
