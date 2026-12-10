@@ -199,3 +199,10 @@ A collection of flashcards for learning.
 
 претерпеть
 
+
+## foreseeable
+
+прогнозируемый
+
+предвидимый
+
