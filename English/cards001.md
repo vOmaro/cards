@@ -206,3 +206,10 @@ A collection of flashcards for learning.
 
 предвидимый
 
+
+## obstruct
+
+препятствовать
+
+мешать
+
