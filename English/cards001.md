@@ -180,3 +180,10 @@ A collection of flashcards for learning.
 
 освещенный
 
+
+## built-up
+
+населенный пункт
+
+застроенный
+
