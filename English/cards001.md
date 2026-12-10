@@ -220,3 +220,10 @@ A collection of flashcards for learning.
 
 прогнозировать
 
+
+## end up
+
+закончить
+
+оканчиваться
+
