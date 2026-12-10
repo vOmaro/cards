@@ -170,3 +170,8 @@ A collection of flashcards for learning.
 
 преимущество
 
+
+## prevail
+
+преобладать
+
