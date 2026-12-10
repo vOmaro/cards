@@ -175,3 +175,8 @@ A collection of flashcards for learning.
 
 преобладать
 
+
+## lit
+
+освещенный
+
