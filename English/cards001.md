@@ -232,3 +232,8 @@ A collection of flashcards for learning.
 
 проезжая часть
 
+
+## forbid
+
+запрещать
+
