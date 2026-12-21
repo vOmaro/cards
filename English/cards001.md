@@ -247,3 +247,10 @@ A collection of flashcards for learning.
 
 приближающийся
 
+
+## regardless
+
+не взирая на
+
+не смотря на
+
