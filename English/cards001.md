@@ -242,3 +242,8 @@ A collection of flashcards for learning.
 
 платная дорога
 
+
+## oncoming
+
+приближающийся
+
